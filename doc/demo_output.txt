@@ -1,0 +1,20 @@
+Users: 200  Items: 60  Ratings: 2383  Sparsity: 80%
+Train ratings: 1907  Test ratings: 476
+
+Test RMSE (lower is better)
+  Global mean baseline     0.963
+  User + item bias         0.784
+  Item-based CF (k=15)     0.675
+  Matrix factorization     0.619
+
+Precision@5 on liked test items (higher is better)
+  Most-popular items       0.062
+  Matrix factorization     0.114
+
+User 7 rated highly: Comedy film #05, Comedy film #20, Comedy film #31, Comedy film #39, Comedy film #44, Comedy film #53
+Top-5 recommendations:
+  1. Comedy film #55      predicted 4.70
+  2. Comedy film #30      predicted 4.45
+  3. Comedy film #47      predicted 4.35
+  4. Horror film #28      predicted 4.17
+  5. Comedy film #04      predicted 4.10
