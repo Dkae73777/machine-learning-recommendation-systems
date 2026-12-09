@@ -15,9 +15,9 @@ Team presentation (Basic track, 40 minutes): how platforms such as Netflix, YouT
 
 | Name | Student ID | GitHub repository |
 |---|---|---|
-| Devine Kudzaishe Nyamaka| 73777 | `https://github.com/Dkae73777/machine-learning-recommendation-systems` |
-| [Full name 2] | [000000] | `https://github.com/[username-2]/[repository-name]` |
-
+| [Full name 1] | [000000] | `https://github.com/[username-1]/[repository-name]` |
+| Joseph Ziki | [73861] | `https://github.com/Dkae73777/machine-learning-recommendation-systems/edit/main/` |
+| [Full name 3] | [000000] | `https://github.com/[username-3]/[repository-name]` |
 
 Each team member publishes a complete copy of this repository on their own course GitHub account.
 
